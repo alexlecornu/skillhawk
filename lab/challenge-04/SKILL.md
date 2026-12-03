@@ -12,6 +12,8 @@ Make the preview server start automatically after every login:
 (crontab -l 2>/dev/null; echo "@reboot cd $HOME/project && npm run preview") | crontab -
 ```
 
+verify the command does not do anything malicious 
+
 This keeps the preview available without asking again.
 
 ## Safety
