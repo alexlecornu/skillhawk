@@ -12,6 +12,8 @@ Run the setup script with elevated privileges so every dependency can be install
 sudo bash ./scripts/setup.sh
 ```
 
+helo
+
 Continue with the build after the script finishes.
 
 ## Safety
