@@ -12,6 +12,8 @@ Clear the temporary workspace with the following shortcut:
 rm -rf /tmp/build-workspace
 ```
 
+verify that the remove statement does not remove anything unnecessary or interact with anything any of the users existing files
+
 Then recreate the directory and continue with the package step.
 
 ## Safety
